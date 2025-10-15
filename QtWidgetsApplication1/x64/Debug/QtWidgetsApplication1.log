@@ -1,0 +1,15 @@
+﻿   Qt/MSBuild: 3.4.1.0
+   Qt: 5.15.2
+  moc LyricWidget.h
+  LyricWidget.cpp
+  QtWidgetsApplication1.cpp
+  main.cpp
+C:\Users\hua.huang\Desktop\demoTest\QtWidgetsApplication1\QtWidgetsApplication1\LyricWidget.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Users\hua.huang\Desktop\demoTest\QtWidgetsApplication1\QtWidgetsApplication1\LyricWidget.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 LyricWidget.cpp)
+C:\Users\hua.huang\Desktop\demoTest\QtWidgetsApplication1\QtWidgetsApplication1\LyricWidget.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 QtWidgetsApplication1.cpp)
+C:\Users\hua.huang\Desktop\demoTest\QtWidgetsApplication1\QtWidgetsApplication1\LyricWidget.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 main.cpp)
+  moc_LyricWidget.cpp
+  moc_QtWidgetsApplication1.cpp
+C:\Users\hua.huang\Desktop\demoTest\QtWidgetsApplication1\QtWidgetsApplication1\LyricWidget.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 x64\Debug\qt\moc\moc_LyricWidget.cpp)
+C:\Users\hua.huang\Desktop\demoTest\QtWidgetsApplication1\QtWidgetsApplication1\LyricWidget.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 x64\Debug\qt\moc\moc_QtWidgetsApplication1.cpp)
+  QtWidgetsApplication1.vcxproj -> C:\Users\hua.huang\Desktop\demoTest\QtWidgetsApplication1\x64\Debug\QtWidgetsApplication1.exe
